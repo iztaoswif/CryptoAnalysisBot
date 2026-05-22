@@ -1,0 +1,6 @@
+TRADES_KAFKA_TOPIC = "raw-trades"
+TELEGRAM_QUERY_KAFKA_TOPIC = "tg-query"
+NOTIFICATIONS_KAFKA_TOPIC = "notifications"
+ANALYTICS_KAFKA_GROUP_ID = "bot-group"
+
+BOOTSTRAP_SERVERS = "localhost:9092"

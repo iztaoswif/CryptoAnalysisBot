@@ -1,0 +1,2 @@
+TRADES_KAFKA_TOPIC = "raw-trades"
+BOOTSTRAP_SERVERS = "localhost:9092"

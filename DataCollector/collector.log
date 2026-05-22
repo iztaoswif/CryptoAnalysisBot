@@ -1,0 +1,593 @@
+2026-04-11 09:47:46,788 - DEBUG - asyncio - Using selector: EpollSelector
+2026-04-11 09:47:46,788 - DEBUG - root - Entered AsyncExitStack
+2026-04-11 09:47:46,789 - DEBUG - aiokafka.producer.producer - Starting the Kafka producer
+2026-04-11 09:47:46,789 - DEBUG - aiokafka - Attempting to bootstrap via node at localhost:9092
+2026-04-11 09:47:46,793 - DEBUG - aiokafka.conn - Request to localhost:9092 1: ApiVersionRequest_v0()
+2026-04-11 09:47:46,795 - DEBUG - aiokafka.conn - Response from localhost:9092 1: ApiVersionResponse_v0(error_code=0, api_versions=[(api_key=0, min_version=0, max_version=13), (api_key=1, min_version=4, max_version=18), (api_key=2, min_version=1, max_version=11), (api_key=3, min_version=0, max_version=13), (api_key=8, min_version=2, max_version=10), (api_key=9, min_version=1, max_version=10), (api_key=10, min_version=0, max_version=6), (api_key=11, min_version=0, max_version=9), (api_key=12, min_version=0, max_version=4), (api_key=13, min_version=0, max_version=5), (api_key=14, min_version=0, max_version=5), (api_key=15, min_version=0, max_version=6), (api_key=16, min_version=0, max_version=5), (api_key=17, min_version=0, max_version=1), (api_key=18, min_version=0, max_version=4), (api_key=19, min_version=2, max_version=7), (api_key=20, min_version=1, max_version=6), (api_key=21, min_version=0, max_version=2), (api_key=22, min_version=0, max_version=5), (api_key=23, min_version=2, max_version=4), (api_key=24, min_version=0, max_version=5), (api_key=25, min_version=0, max_version=4), (api_key=26, min_version=0, max_version=5), (api_key=27, min_version=1, max_version=2), (api_key=28, min_version=0, max_version=5), (api_key=29, min_version=1, max_version=3), (api_key=30, min_version=1, max_version=3), (api_key=31, min_version=1, max_version=3), (api_key=32, min_version=1, max_version=4), (api_key=33, min_version=0, max_version=2), (api_key=34, min_version=1, max_version=2), (api_key=35, min_version=1, max_version=4), (api_key=36, min_version=0, max_version=2), (api_key=37, min_version=0, max_version=3), (api_key=38, min_version=1, max_version=3), (api_key=39, min_version=1, max_version=2), (api_key=40, min_version=1, max_version=2), (api_key=41, min_version=1, max_version=3), (api_key=42, min_version=0, max_version=2), (api_key=43, min_version=0, max_version=2), (api_key=44, min_version=0, max_version=1), (api_key=45, min_version=0, max_version=1), (api_key=46, min_version=0, max_version=0), (api_key=47, min_version=0, max_version=0), (api_key=48, min_version=0, max_version=1), (api_key=49, min_version=0, max_version=1), (api_key=50, min_version=0, max_version=0), (api_key=51, min_version=0, max_version=0), (api_key=55, min_version=0, max_version=2), (api_key=57, min_version=0, max_version=2), (api_key=60, min_version=0, max_version=2), (api_key=61, min_version=0, max_version=0), (api_key=64, min_version=0, max_version=0), (api_key=65, min_version=0, max_version=0), (api_key=66, min_version=0, max_version=2), (api_key=68, min_version=0, max_version=1), (api_key=69, min_version=0, max_version=1), (api_key=74, min_version=0, max_version=1), (api_key=75, min_version=0, max_version=0), (api_key=76, min_version=1, max_version=1), (api_key=77, min_version=1, max_version=1), (api_key=78, min_version=1, max_version=2), (api_key=79, min_version=1, max_version=2), (api_key=80, min_version=0, max_version=1), (api_key=81, min_version=0, max_version=0), (api_key=83, min_version=0, max_version=0), (api_key=84, min_version=0, max_version=0), (api_key=85, min_version=0, max_version=1), (api_key=86, min_version=0, max_version=0), (api_key=87, min_version=0, max_version=1), (api_key=88, min_version=0, max_version=0), (api_key=89, min_version=0, max_version=0), (api_key=90, min_version=0, max_version=1), (api_key=91, min_version=0, max_version=0), (api_key=92, min_version=0, max_version=0)])
+2026-04-11 09:47:46,795 - DEBUG - aiokafka.conn - Request to localhost:9092 2: MetadataRequest_v5(topics=[], allow_auto_topic_creation=True)
+2026-04-11 09:47:46,796 - DEBUG - aiokafka.conn - Response from localhost:9092 2: MetadataResponse_v5(throttle_time_ms=0, brokers=[(node_id=1, host='localhost', port=9092, rack=None)], cluster_id='5L6g3nShT-eMCtK--X86sw', controller_id=1, topics=[])
+2026-04-11 09:47:46,796 - DEBUG - aiokafka.cluster - Updated cluster metadata to ClusterMetadata(brokers: 1, topics: 0, groups: 0)
+2026-04-11 09:47:46,796 - DEBUG - aiokafka.conn - Closing connection at localhost:9092 (None, None)
+2026-04-11 09:47:46,796 - DEBUG - aiokafka - Received cluster metadata: ClusterMetadata(brokers: 1, topics: 0, groups: 0)
+2026-04-11 09:47:46,796 - DEBUG - aiokafka.producer.producer - Kafka producer started
+2026-04-11 09:47:46,796 - DEBUG - root - Initialized producer with value serializer
+2026-04-11 09:47:46,818 - DEBUG - websockets.client - = connection is CONNECTING
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > GET /stream?streams=btcusdt@trade HTTP/1.1
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > Host: stream.binance.com:9443
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > Upgrade: websocket
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > Connection: Upgrade
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > Sec-WebSocket-Key: oNNsxEa5OXSNrCjOUWXhug==
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > Sec-WebSocket-Version: 13
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > Sec-WebSocket-Extensions: permessage-deflate; client_max_window_bits
+2026-04-11 09:47:47,826 - DEBUG - websockets.client - > User-Agent: Python/3.12 websockets/16.0
+2026-04-11 09:47:48,132 - DEBUG - websockets.client - < HTTP/1.1 101 Switching Protocols
+2026-04-11 09:47:48,133 - DEBUG - websockets.client - < Date: Sat, 11 Apr 2026 06:47:47 GMT
+2026-04-11 09:47:48,133 - DEBUG - websockets.client - < Connection: upgrade
+2026-04-11 09:47:48,133 - DEBUG - websockets.client - < Upgrade: websocket
+2026-04-11 09:47:48,133 - DEBUG - websockets.client - < Sec-WebSocket-Accept: et0JgQHhXZMVG2EhKJNn1F8jXC8=
+2026-04-11 09:47:48,133 - DEBUG - websockets.client - < Sec-WebSocket-Extensions: permessage-deflate; server_no_context_takeover; client_max_window_bits=15
+2026-04-11 09:47:48,133 - DEBUG - websockets.client - = connection is OPEN
+2026-04-11 09:47:48,133 - INFO - root - Connected to URI: <wss://stream.binance.com:9443/stream?streams=btcusdt@trade>
+2026-04-11 09:47:48,439 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...146,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:48,440 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890068146,"s":"BTCUSDT","t":6207119822,"p":"72727.56000000","q":"0.06578000","T":1775890068146,"m":true,"M":true}}
+2026-04-11 09:47:49,757 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...32,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:49,757 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...32,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:49,757 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...32,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:49,758 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890069533,"s":"BTCUSDT","t":6207119823,"p":"72727.57000000","q":"0.00055000","T":1775890069532,"m":false,"M":true}}
+2026-04-11 09:47:49,758 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890069533,"s":"BTCUSDT","t":6207119824,"p":"72727.57000000","q":"0.00052000","T":1775890069532,"m":false,"M":true}}
+2026-04-11 09:47:49,758 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890069533,"s":"BTCUSDT","t":6207119825,"p":"72727.57000000","q":"0.01053000","T":1775890069532,"m":false,"M":true}}
+2026-04-11 09:47:49,809 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...85,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:49,809 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890069585,"s":"BTCUSDT","t":6207119826,"p":"72727.57000000","q":"0.00341000","T":1775890069585,"m":false,"M":true}}
+2026-04-11 09:47:50,280 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:50,280 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890070055,"s":"BTCUSDT","t":6207119827,"p":"72727.57000000","q":"0.00100000","T":1775890070055,"m":false,"M":true}}
+2026-04-11 09:47:50,487 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...193,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:50,487 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890070193,"s":"BTCUSDT","t":6207119828,"p":"72727.56000000","q":"0.01672000","T":1775890070193,"m":true,"M":true}}
+2026-04-11 09:47:51,409 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,410 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,410 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,410 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,410 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,410 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,410 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119829,"p":"72727.57000000","q":"0.03506000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119830,"p":"72727.57000000","q":"0.00015000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119831,"p":"72727.57000000","q":"0.00008000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119832,"p":"72727.57000000","q":"0.00008000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119833,"p":"72727.57000000","q":"0.00008000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119834,"p":"72727.57000000","q":"0.02681000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:51,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071140,"s":"BTCUSDT","t":6207119835,"p":"72727.57000000","q":"0.00906000","T":1775890071140,"m":false,"M":true}}
+2026-04-11 09:47:52,128 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...45,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:52,128 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890071846,"s":"BTCUSDT","t":6207119836,"p":"72727.57000000","q":"0.00094000","T":1775890071845,"m":false,"M":true}}
+2026-04-11 09:47:52,535 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...04,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:52,536 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890072205,"s":"BTCUSDT","t":6207119837,"p":"72727.57000000","q":"0.00051000","T":1775890072204,"m":false,"M":true}}
+2026-04-11 09:47:53,151 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...59,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:53,151 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890072859,"s":"BTCUSDT","t":6207119838,"p":"72727.57000000","q":"0.00019000","T":1775890072859,"m":false,"M":true}}
+2026-04-11 09:47:55,469 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...244,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:55,470 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...244,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:55,470 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...244,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:55,470 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890075244,"s":"BTCUSDT","t":6207119839,"p":"72727.56000000","q":"0.00007000","T":1775890075244,"m":true,"M":true}}
+2026-04-11 09:47:55,471 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890075244,"s":"BTCUSDT","t":6207119840,"p":"72727.56000000","q":"0.00015000","T":1775890075244,"m":true,"M":true}}
+2026-04-11 09:47:55,471 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890075244,"s":"BTCUSDT","t":6207119841,"p":"72727.56000000","q":"0.00005000","T":1775890075244,"m":true,"M":true}}
+2026-04-11 09:47:55,600 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...375,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:55,601 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...375,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:55,601 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890075375,"s":"BTCUSDT","t":6207119842,"p":"72727.56000000","q":"0.00002000","T":1775890075375,"m":true,"M":true}}
+2026-04-11 09:47:55,601 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890075375,"s":"BTCUSDT","t":6207119843,"p":"72727.56000000","q":"0.00011000","T":1775890075375,"m":true,"M":true}}
+2026-04-11 09:47:56,145 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...21,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:56,145 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890075921,"s":"BTCUSDT","t":6207119844,"p":"72727.57000000","q":"0.00014000","T":1775890075921,"m":false,"M":true}}
+2026-04-11 09:47:56,631 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...57,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:56,632 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890076357,"s":"BTCUSDT","t":6207119845,"p":"72727.57000000","q":"0.01343000","T":1775890076357,"m":false,"M":true}}
+2026-04-11 09:47:57,041 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...750,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:57,042 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890076750,"s":"BTCUSDT","t":6207119846,"p":"72727.56000000","q":"0.00018000","T":1775890076750,"m":true,"M":true}}
+2026-04-11 09:47:57,219 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...95,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:57,219 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890076995,"s":"BTCUSDT","t":6207119847,"p":"72727.57000000","q":"0.00078000","T":1775890076995,"m":false,"M":true}}
+2026-04-11 09:47:58,270 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...67,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:47:58,270 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890077968,"s":"BTCUSDT","t":6207119848,"p":"72727.57000000","q":"0.00006000","T":1775890077967,"m":false,"M":true}}
+2026-04-11 09:47:58,372 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,372 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,372 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,372 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,373 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,374 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119849,"p":"72727.56000000","q":"0.07626000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119850,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119851,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119852,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119853,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119854,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119855,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119856,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119857,"p":"72727.56000000","q":"0.00069000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119858,"p":"72727.56000000","q":"0.00048000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119859,"p":"72727.56000000","q":"0.00015000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119860,"p":"72727.56000000","q":"0.00231000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119861,"p":"72727.56000000","q":"0.00260000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119862,"p":"72727.56000000","q":"0.00012000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,375 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119863,"p":"72727.56000000","q":"0.00008000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,376 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119864,"p":"72727.56000000","q":"0.00008000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,376 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119865,"p":"72727.56000000","q":"0.00008000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,376 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119866,"p":"72727.56000000","q":"0.00008000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,376 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119867,"p":"72727.56000000","q":"0.00008000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,376 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078146,"s":"BTCUSDT","t":6207119868,"p":"72727.56000000","q":"0.00252000","T":1775890078145,"m":true,"M":true}}
+2026-04-11 09:47:58,782 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...492,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:47:58,782 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890078492,"s":"BTCUSDT","t":6207119869,"p":"72727.56000000","q":"0.00010000","T":1775890078492,"m":true,"M":true}}
+2026-04-11 09:48:00,215 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...85,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:00,216 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890079985,"s":"BTCUSDT","t":6207119870,"p":"72727.57000000","q":"0.00080000","T":1775890079985,"m":false,"M":true}}
+2026-04-11 09:48:00,278 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...053,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:00,279 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890080054,"s":"BTCUSDT","t":6207119871,"p":"72727.56000000","q":"0.00123000","T":1775890080053,"m":true,"M":true}}
+2026-04-11 09:48:00,830 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...560,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:00,831 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890080561,"s":"BTCUSDT","t":6207119872,"p":"72727.56000000","q":"0.00050000","T":1775890080560,"m":true,"M":true}}
+2026-04-11 09:48:01,449 - DEBUG - websockets.client - < PING '1775890081224' [text, 13 bytes]
+2026-04-11 09:48:01,450 - DEBUG - websockets.client - > PONG '1775890081224' [text, 13 bytes]
+2026-04-11 09:48:04,779 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,779 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,780 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,780 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,780 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,780 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,780 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...42,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,780 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119873,"p":"72727.57000000","q":"0.00015000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,780 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119874,"p":"72727.57000000","q":"0.00207000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,780 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119875,"p":"72727.57000000","q":"0.00015000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,781 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119876,"p":"72727.57000000","q":"0.00015000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,781 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119877,"p":"72727.57000000","q":"0.00573000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,781 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119878,"p":"72727.57000000","q":"0.00347000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,781 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084553,"s":"BTCUSDT","t":6207119879,"p":"72727.57000000","q":"0.00202000","T":1775890084542,"m":false,"M":true}}
+2026-04-11 09:48:04,797 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,797 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,797 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,797 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,797 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,797 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,798 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,799 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,800 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119880,"p":"72727.57000000","q":"0.06398000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119881,"p":"72727.57000000","q":"0.00347000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119882,"p":"72727.57000000","q":"0.00172000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119883,"p":"72727.57000000","q":"0.03000000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119884,"p":"72727.57000000","q":"0.05000000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119885,"p":"72727.57000000","q":"0.00028000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119886,"p":"72727.57000000","q":"0.00015000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119887,"p":"72727.57000000","q":"0.00015000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119888,"p":"72727.57000000","q":"0.00015000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,800 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119889,"p":"72727.57000000","q":"0.00070000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119890,"p":"72727.57000000","q":"0.00015000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119891,"p":"72727.57000000","q":"0.00048000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119892,"p":"72727.57000000","q":"0.00048000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119893,"p":"72727.57000000","q":"0.00047000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119894,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119895,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119896,"p":"72727.57000000","q":"0.00015000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119897,"p":"72727.57000000","q":"0.01235000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119898,"p":"72727.57000000","q":"0.00224000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119899,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119900,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119901,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119902,"p":"72727.57000000","q":"0.00010000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119903,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119904,"p":"72727.57000000","q":"0.00008000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119905,"p":"72727.57000000","q":"0.01200000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:04,801 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084561,"s":"BTCUSDT","t":6207119906,"p":"72727.57000000","q":"0.00622000","T":1775890084546,"m":false,"M":true}}
+2026-04-11 09:48:05,015 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,016 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,017 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,018 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,019 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,020 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,022 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,023 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,024 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...47,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...48,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...48,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...48,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...55,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,025 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...74,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...74,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,026 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...78,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,027 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...607,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:05,027 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...33,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119907,"p":"72727.57000000","q":"0.00578000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119908,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119909,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119910,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119911,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119912,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119913,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119914,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119915,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119916,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119917,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119918,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119919,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119920,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119921,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119922,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119923,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119924,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119925,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119926,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119927,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119928,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119929,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,028 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119930,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119931,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119932,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119933,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119934,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119935,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119936,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119937,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119938,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119939,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119940,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119941,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119942,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119943,"p":"72727.57000000","q":"0.01000000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119944,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119945,"p":"72727.57000000","q":"0.01200000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119946,"p":"72727.57000000","q":"0.01300000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,029 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119947,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119948,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119949,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119950,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119951,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119952,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119953,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119954,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119955,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119956,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119957,"p":"72727.57000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119958,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119959,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119960,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119961,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119962,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,030 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119963,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119964,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119965,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119966,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119967,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119968,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119969,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119970,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119971,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119972,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119973,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119974,"p":"72727.57000000","q":"0.00067000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119975,"p":"72727.57000000","q":"0.00347000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119976,"p":"72727.57000000","q":"0.00085000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119977,"p":"72727.58000000","q":"0.00071000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119978,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,031 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119979,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119980,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119981,"p":"72727.58000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119982,"p":"72727.58000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119983,"p":"72727.58000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119984,"p":"72727.58000000","q":"0.00008000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119985,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119986,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119987,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119988,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119989,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119990,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119991,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119992,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119993,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,032 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119994,"p":"72727.58000000","q":"0.00289000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119995,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119996,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119997,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119998,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207119999,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120000,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120001,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120002,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120003,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120004,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120005,"p":"72727.58000000","q":"0.00103000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120006,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120007,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120008,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120009,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,033 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120010,"p":"72727.58000000","q":"0.00348000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120011,"p":"72727.58000000","q":"0.00094000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120012,"p":"72728.00000000","q":"0.00040000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120013,"p":"72728.00000000","q":"0.00040000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084562,"s":"BTCUSDT","t":6207120014,"p":"72728.00000000","q":"0.00040000","T":1775890084547,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084565,"s":"BTCUSDT","t":6207120015,"p":"72728.68000000","q":"0.00439000","T":1775890084548,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084565,"s":"BTCUSDT","t":6207120016,"p":"72729.31000000","q":"0.00007000","T":1775890084548,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084565,"s":"BTCUSDT","t":6207120017,"p":"72729.53000000","q":"0.00008000","T":1775890084548,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084571,"s":"BTCUSDT","t":6207120018,"p":"72729.68000000","q":"0.00026000","T":1775890084555,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084571,"s":"BTCUSDT","t":6207120019,"p":"72730.00000000","q":"0.00040000","T":1775890084555,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084571,"s":"BTCUSDT","t":6207120020,"p":"72730.00000000","q":"0.00040000","T":1775890084555,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084571,"s":"BTCUSDT","t":6207120021,"p":"72730.00000000","q":"0.00040000","T":1775890084555,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084571,"s":"BTCUSDT","t":6207120022,"p":"72730.80000000","q":"0.00007000","T":1775890084555,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084571,"s":"BTCUSDT","t":6207120023,"p":"72730.82000000","q":"0.01206000","T":1775890084555,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120024,"p":"72730.82000000","q":"0.06794000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120025,"p":"72730.82000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120026,"p":"72730.82000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120027,"p":"72730.82000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120028,"p":"72730.84000000","q":"0.00069000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,034 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120029,"p":"72730.90000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120030,"p":"72730.90000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120031,"p":"72730.90000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084584,"s":"BTCUSDT","t":6207120032,"p":"72730.90000000","q":"0.00008000","T":1775890084573,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084585,"s":"BTCUSDT","t":6207120033,"p":"72731.02000000","q":"0.00083000","T":1775890084574,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084585,"s":"BTCUSDT","t":6207120034,"p":"72731.02000000","q":"0.00083000","T":1775890084574,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084588,"s":"BTCUSDT","t":6207120035,"p":"72731.02000000","q":"0.00615000","T":1775890084578,"m":false,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084610,"s":"BTCUSDT","t":6207120036,"p":"72730.90000000","q":"0.10107000","T":1775890084607,"m":true,"M":true}}
+2026-04-11 09:48:05,035 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890084634,"s":"BTCUSDT","t":6207120037,"p":"72730.91000000","q":"0.00056000","T":1775890084633,"m":false,"M":true}}
+2026-04-11 09:48:05,430 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...205,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:05,430 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...205,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:05,430 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890085206,"s":"BTCUSDT","t":6207120038,"p":"72730.90000000","q":"0.00007000","T":1775890085205,"m":true,"M":true}}
+2026-04-11 09:48:05,431 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890085206,"s":"BTCUSDT","t":6207120039,"p":"72730.90000000","q":"0.00017000","T":1775890085205,"m":true,"M":true}}
+2026-04-11 09:48:07,069 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...45,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:07,070 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890086845,"s":"BTCUSDT","t":6207120040,"p":"72730.91000000","q":"0.00006000","T":1775890086845,"m":false,"M":true}}
+2026-04-11 09:48:08,135 - DEBUG - websockets.client - > PING 78 07 cc 42 [binary, 4 bytes]
+2026-04-11 09:48:08,135 - DEBUG - websockets.client - % sent keepalive ping
+2026-04-11 09:48:08,464 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...98,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:08,465 - DEBUG - websockets.client - < PONG 78 07 cc 42 [binary, 4 bytes]
+2026-04-11 09:48:08,465 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890088198,"s":"BTCUSDT","t":6207120041,"p":"72730.91000000","q":"0.00019000","T":1775890088198,"m":false,"M":true}}
+2026-04-11 09:48:08,465 - DEBUG - websockets.client - % received keepalive pong
+2026-04-11 09:48:09,535 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...91,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:09,535 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890089292,"s":"BTCUSDT","t":6207120042,"p":"72730.91000000","q":"0.00013000","T":1775890089291,"m":false,"M":true}}
+2026-04-11 09:48:09,739 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...485,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:09,739 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890089485,"s":"BTCUSDT","t":6207120043,"p":"72730.90000000","q":"0.01219000","T":1775890089485,"m":true,"M":true}}
+2026-04-11 09:48:11,890 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...614,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:11,890 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890091614,"s":"BTCUSDT","t":6207120044,"p":"72730.90000000","q":"0.00034000","T":1775890091614,"m":true,"M":true}}
+2026-04-11 09:48:14,757 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...15,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:14,757 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094515,"s":"BTCUSDT","t":6207120045,"p":"72730.91000000","q":"0.00023000","T":1775890094515,"m":false,"M":true}}
+2026-04-11 09:48:15,042 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,042 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,042 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,042 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,042 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,043 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,043 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,043 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,043 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,043 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,043 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,044 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,044 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,044 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,044 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...760,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,044 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120046,"p":"72730.90000000","q":"0.00015000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120047,"p":"72730.90000000","q":"0.00008000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120048,"p":"72730.90000000","q":"0.00008000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120049,"p":"72730.90000000","q":"0.00015000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120050,"p":"72730.90000000","q":"0.00015000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120051,"p":"72730.90000000","q":"0.00015000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120052,"p":"72730.90000000","q":"0.00015000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120053,"p":"72730.90000000","q":"0.00008000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,045 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120054,"p":"72730.90000000","q":"0.00007000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,046 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120055,"p":"72730.90000000","q":"0.00008000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,046 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120056,"p":"72730.90000000","q":"0.00015000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,046 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120057,"p":"72730.90000000","q":"0.00048000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,046 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120058,"p":"72730.90000000","q":"0.00069000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,046 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120059,"p":"72730.90000000","q":"0.00008000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,046 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890094760,"s":"BTCUSDT","t":6207120060,"p":"72730.90000000","q":"0.13495000","T":1775890094760,"m":true,"M":true}}
+2026-04-11 09:48:15,473 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...196,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:15,474 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890095196,"s":"BTCUSDT","t":6207120061,"p":"72730.90000000","q":"0.00120000","T":1775890095196,"m":true,"M":true}}
+2026-04-11 09:48:16,499 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...73,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:16,500 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890096273,"s":"BTCUSDT","t":6207120062,"p":"72730.91000000","q":"0.00962000","T":1775890096273,"m":false,"M":true}}
+2026-04-11 09:48:17,317 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...81,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:17,317 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890097081,"s":"BTCUSDT","t":6207120063,"p":"72730.91000000","q":"0.00042000","T":1775890097081,"m":false,"M":true}}
+2026-04-11 09:48:18,055 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...30,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:18,055 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890097830,"s":"BTCUSDT","t":6207120064,"p":"72730.91000000","q":"0.00016000","T":1775890097830,"m":false,"M":true}}
+2026-04-11 09:48:18,546 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...13,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:18,546 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890098313,"s":"BTCUSDT","t":6207120065,"p":"72730.91000000","q":"0.00021000","T":1775890098313,"m":false,"M":true}}
+2026-04-11 09:48:18,750 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...46,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:18,751 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890098446,"s":"BTCUSDT","t":6207120066,"p":"72730.91000000","q":"0.00029000","T":1775890098446,"m":false,"M":true}}
+2026-04-11 09:48:19,959 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...34,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:19,959 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890099734,"s":"BTCUSDT","t":6207120067,"p":"72730.91000000","q":"0.00021000","T":1775890099734,"m":false,"M":true}}
+2026-04-11 09:48:19,995 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...70,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:19,995 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890099770,"s":"BTCUSDT","t":6207120068,"p":"72730.91000000","q":"0.00014000","T":1775890099770,"m":false,"M":true}}
+2026-04-11 09:48:20,021 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...795,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:20,021 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890099796,"s":"BTCUSDT","t":6207120069,"p":"72730.90000000","q":"0.00068000","T":1775890099795,"m":true,"M":true}}
+2026-04-11 09:48:20,055 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...30,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:20,056 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890099830,"s":"BTCUSDT","t":6207120070,"p":"72730.91000000","q":"0.00069000","T":1775890099830,"m":false,"M":true}}
+2026-04-11 09:48:20,070 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...845,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:20,070 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890099846,"s":"BTCUSDT","t":6207120071,"p":"72730.90000000","q":"0.00009000","T":1775890099845,"m":true,"M":true}}
+2026-04-11 09:48:20,559 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...34,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:20,560 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890100334,"s":"BTCUSDT","t":6207120072,"p":"72730.91000000","q":"0.00047000","T":1775890100334,"m":false,"M":true}}
+2026-04-11 09:48:21,311 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...069,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:21,311 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890101069,"s":"BTCUSDT","t":6207120073,"p":"72730.90000000","q":"0.00281000","T":1775890101069,"m":true,"M":true}}
+2026-04-11 09:48:21,482 - DEBUG - websockets.client - < PING '1775890101258' [text, 13 bytes]
+2026-04-11 09:48:21,482 - DEBUG - websockets.client - > PONG '1775890101258' [text, 13 bytes]
+2026-04-11 09:48:22,642 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...21,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:22,642 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890102322,"s":"BTCUSDT","t":6207120074,"p":"72730.91000000","q":"0.00010000","T":1775890102321,"m":false,"M":true}}
+2026-04-11 09:48:23,041 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...816,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:23,042 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890102816,"s":"BTCUSDT","t":6207120075,"p":"72730.90000000","q":"0.04640000","T":1775890102816,"m":true,"M":true}}
+2026-04-11 09:48:23,371 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...146,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:23,371 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890103146,"s":"BTCUSDT","t":6207120076,"p":"72730.90000000","q":"0.04358000","T":1775890103146,"m":true,"M":true}}
+2026-04-11 09:48:24,250 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...25,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:24,250 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890104025,"s":"BTCUSDT","t":6207120077,"p":"72730.91000000","q":"0.00027000","T":1775890104025,"m":false,"M":true}}
+2026-04-11 09:48:25,559 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...34,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:25,559 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890105334,"s":"BTCUSDT","t":6207120078,"p":"72730.91000000","q":"0.00011000","T":1775890105334,"m":false,"M":true}}
+2026-04-11 09:48:25,817 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...39,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:25,817 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890105539,"s":"BTCUSDT","t":6207120079,"p":"72730.91000000","q":"0.00020000","T":1775890105539,"m":false,"M":true}}
+2026-04-11 09:48:26,841 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...581,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:26,842 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890106582,"s":"BTCUSDT","t":6207120080,"p":"72730.90000000","q":"0.00015000","T":1775890106581,"m":true,"M":true}}
+2026-04-11 09:48:27,370 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...145,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:27,371 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890107146,"s":"BTCUSDT","t":6207120081,"p":"72730.90000000","q":"0.00481000","T":1775890107145,"m":true,"M":true}}
+2026-04-11 09:48:27,411 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...187,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:27,411 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890107187,"s":"BTCUSDT","t":6207120082,"p":"72730.90000000","q":"0.00012000","T":1775890107187,"m":true,"M":true}}
+2026-04-11 09:48:28,137 - DEBUG - websockets.client - > PING dd b8 cb 00 [binary, 4 bytes]
+2026-04-11 09:48:28,137 - DEBUG - websockets.client - % sent keepalive ping
+2026-04-11 09:48:28,213 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...89,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:28,214 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890107989,"s":"BTCUSDT","t":6207120083,"p":"72730.91000000","q":"0.00017000","T":1775890107989,"m":false,"M":true}}
+2026-04-11 09:48:28,499 - DEBUG - websockets.client - < PONG dd b8 cb 00 [binary, 4 bytes]
+2026-04-11 09:48:28,500 - DEBUG - websockets.client - % received keepalive pong
+2026-04-11 09:48:28,637 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...413,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:28,637 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890108413,"s":"BTCUSDT","t":6207120084,"p":"72730.90000000","q":"0.00010000","T":1775890108413,"m":true,"M":true}}
+2026-04-11 09:48:30,479 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...54,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:30,480 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890110254,"s":"BTCUSDT","t":6207120085,"p":"72730.91000000","q":"0.00020000","T":1775890110254,"m":false,"M":true}}
+2026-04-11 09:48:30,629 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...74,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:30,630 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890110375,"s":"BTCUSDT","t":6207120086,"p":"72730.91000000","q":"0.00013000","T":1775890110374,"m":false,"M":true}}
+2026-04-11 09:48:31,039 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...97,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:31,040 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890110798,"s":"BTCUSDT","t":6207120087,"p":"72730.91000000","q":"0.00010000","T":1775890110797,"m":false,"M":true}}
+2026-04-11 09:48:31,859 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...98,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:31,859 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890111598,"s":"BTCUSDT","t":6207120088,"p":"72730.91000000","q":"0.00017000","T":1775890111598,"m":false,"M":true}}
+2026-04-11 09:48:32,027 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...801,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:32,027 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890111802,"s":"BTCUSDT","t":6207120089,"p":"72730.90000000","q":"0.00027000","T":1775890111801,"m":true,"M":true}}
+2026-04-11 09:48:32,165 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...913,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:32,166 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890111913,"s":"BTCUSDT","t":6207120090,"p":"72730.90000000","q":"0.00019000","T":1775890111913,"m":true,"M":true}}
+2026-04-11 09:48:32,677 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...40,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:32,678 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890112440,"s":"BTCUSDT","t":6207120091,"p":"72730.91000000","q":"0.00261000","T":1775890112440,"m":false,"M":true}}
+2026-04-11 09:48:32,882 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...574,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:32,883 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890112574,"s":"BTCUSDT","t":6207120092,"p":"72730.90000000","q":"0.00194000","T":1775890112574,"m":true,"M":true}}
+2026-04-11 09:48:33,191 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...933,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:33,191 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890112934,"s":"BTCUSDT","t":6207120093,"p":"72730.90000000","q":"0.00016000","T":1775890112933,"m":true,"M":true}}
+2026-04-11 09:48:33,222 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...95,"m":false,"M":true}}' [169 bytes]
+2026-04-11 09:48:33,222 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890112995,"s":"BTCUSDT","t":6207120094,"p":"72730.91000000","q":"0.00028000","T":1775890112995,"m":false,"M":true}}
+2026-04-11 09:48:33,372 - DEBUG - websockets.client - < TEXT '{"stream":"btcusdt@trade","data":{"e":"trade","...147,"m":true,"M":true}}' [168 bytes]
+2026-04-11 09:48:33,372 - WARNING - root - Skipping malformed message: 's'. Raw: {"stream":"btcusdt@trade","data":{"e":"trade","E":1775890113147,"s":"BTCUSDT","t":6207120095,"p":"72730.90000000","q":"0.04506000","T":1775890113147,"m":true,"M":true}}
+2026-04-11 09:48:33,458 - DEBUG - websockets.client - > CLOSE 1000 (OK) [2 bytes]
+2026-04-11 09:48:33,458 - DEBUG - websockets.client - = connection is CLOSING
+2026-04-11 09:48:33,795 - DEBUG - aiokafka.producer.producer - The Kafka producer has closed.

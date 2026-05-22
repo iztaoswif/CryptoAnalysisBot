@@ -1,0 +1,66 @@
+2026-04-11 09:48:21,210 - INFO - Starting Analytics Service. Connecting to localhost:9092
+2026-04-11 09:48:21,214 - INFO - Notification Producer connected.
+2026-04-11 09:48:21,214 - INFO - Updating subscribed topics to: frozenset({<TOPIC.TRADES: 'raw-trades'>})
+2026-04-11 09:48:21,219 - INFO - Discovered coordinator 1 for group analytics-group
+2026-04-11 09:48:21,219 - INFO - Revoking previously assigned partitions set() for group analytics-group
+2026-04-11 09:48:21,219 - INFO - (Re-)joining group analytics-group
+2026-04-11 09:48:24,220 - INFO - Joined group 'analytics-group' (generation 36) with member_id aiokafka-0.13.0-76eca63f-26b8-4619-b92a-cc47cb5acb60
+2026-04-11 09:48:24,221 - INFO - Elected group leader -- performing partition assignments using roundrobin
+2026-04-11 09:48:24,221 - INFO - Successfully synced group analytics-group with generation 36
+2026-04-11 09:48:24,222 - INFO - Setting newly assigned partitions {TopicPartition(topic='raw-trades', partition=0)} for group analytics-group
+2026-04-11 09:48:24,222 - INFO - Trade Consumer connected to group: analytics-group
+2026-04-11 09:48:24,222 - INFO - Updating subscribed topics to: frozenset({<TOPIC.TELEGRAM_QUERY: 'tg-query'>})
+2026-04-11 09:48:24,227 - INFO - Discovered coordinator 1 for group analytics-group
+2026-04-11 09:48:24,227 - INFO - Revoking previously assigned partitions set() for group analytics-group
+2026-04-11 09:48:24,227 - INFO - (Re-)joining group analytics-group
+2026-04-11 09:48:27,224 - WARNING - Heartbeat failed for group analytics-group because it is rebalancing
+2026-04-11 09:48:27,225 - INFO - Revoking previously assigned partitions frozenset({TopicPartition(topic='raw-trades', partition=0)}) for group analytics-group
+2026-04-11 09:48:27,225 - INFO - (Re-)joining group analytics-group
+2026-04-11 09:48:27,226 - INFO - Joined group 'analytics-group' (generation 37) with member_id aiokafka-0.13.0-76eca63f-26b8-4619-b92a-cc47cb5acb60
+2026-04-11 09:48:27,226 - INFO - Elected group leader -- performing partition assignments using roundrobin
+2026-04-11 09:48:27,226 - INFO - Joined group 'analytics-group' (generation 37) with member_id aiokafka-0.13.0-03ca2df3-b3e7-44c0-8d3c-6718b79582b7
+2026-04-11 09:48:27,231 - INFO - Metadata for topic has changed from {'raw-trades': 1} to {'tg-query': 1, 'raw-trades': 1}. 
+2026-04-11 09:48:27,232 - INFO - Successfully synced group analytics-group with generation 37
+2026-04-11 09:48:27,232 - INFO - Successfully synced group analytics-group with generation 37
+2026-04-11 09:48:27,232 - INFO - Setting newly assigned partitions {TopicPartition(topic='tg-query', partition=0)} for group analytics-group
+2026-04-11 09:48:27,232 - INFO - Setting newly assigned partitions {TopicPartition(topic='raw-trades', partition=0)} for group analytics-group
+2026-04-11 09:48:27,232 - INFO - Telegram Consumer connected to group: analytics-group
+2026-04-11 09:48:27,233 - INFO - Telegram Worker started. Waiting for queries
+2026-04-11 09:48:27,263 - INFO - LeaveGroup request succeeded
+2026-04-11 09:48:27,265 - INFO - LeaveGroup request succeeded
+2026-04-11 09:48:27,266 - CRITICAL - SYSTEM: Analytics crashed! Error: unhandled errors in a TaskGroup (1 sub-exception)
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/main.py", line 86, in <module>
+  |     asyncio.run(main())
+  |   File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+  |     return runner.run(main)
+  |            ^^^^^^^^^^^^^^^^
+  |   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+  |     return self._loop.run_until_complete(task)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+  |     return future.result()
+  |            ^^^^^^^^^^^^^^^
+  |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/main.py", line 69, in main
+  |     async with asyncio.TaskGroup() as task_group:
+  |   File "/usr/lib/python3.12/asyncio/taskgroups.py", line 145, in __aexit__
+  |     raise me from None
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/workers/telegram.py", line 15, in run_telegram_worker
+    |     await orchestrator.handle_subscribe(
+    |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/services/subscription_orchestrator.py", line 21, in handle_subscribe
+    |     message = await self.subscription_helper.subscribe(
+    |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/services/subscription_helper.py", line 35, in subscribe
+    |     message = await strategy.subscribe(
+    |               ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/strategies.py", line 47, in subscribe
+    |     result = await insert_subscriber(
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/home/gabe/Projects/CryptoAnalysisBot/services/analytics/repositories/spikes.py", line 69, in insert_subscriber
+    |     old_symbols: set[str] = set(old_params["symbols"])
+    |                                 ~~~~~~~~~~^^^^^^^^^^^
+    | KeyError: 'symbols'
+    +------------------------------------
